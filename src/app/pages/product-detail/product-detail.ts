@@ -60,7 +60,7 @@ import { ProductCard } from '../../shared/components/product-card/product-card';
           </select>
         </div>
         <div class="voucher-row">
-          <input type="text" [(ngModel)]="reviewComment" name="comment" placeholder="Chia sẻ cảm nhận về bó hoa..." required />
+          <input type="text" [(ngModel)]="reviewComment" name="comment" placeholder="Chia sẻ cảm nhận về sản phẩm..." required />
           <button type="submit" class="btn-primary">Gửi</button>
         </div>
       </form>

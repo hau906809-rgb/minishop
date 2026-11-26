@@ -4,9 +4,9 @@ import { Review } from '../models/product.model';
 const REVIEWS_KEY = 'minishop_reviews';
 
 const SEED_REVIEWS: Review[] = [
-  { id: 1, productId: 1, author: 'Thu Hà', rating: 5, comment: 'Hoa tươi, gói giấy rất sang và giao đúng giờ hẹn!', createdAt: '2026-11-10T09:30:00.000Z' },
-  { id: 2, productId: 1, author: 'Minh Khoa', rating: 4, comment: 'Bó hoa đẹp giống hình, người nhận rất thích.', createdAt: '2026-11-12T14:15:00.000Z' },
-  { id: 3, productId: 2, author: 'Lan Phương', rating: 5, comment: 'Màu hoa rực rỡ, giữ được gần 1 tuần vẫn tươi.', createdAt: '2026-11-14T16:00:00.000Z' }
+  { id: 1, productId: 1, author: 'Thu Hà', rating: 5, comment: 'Sofa ngồi cực êm, đường may chắc chắn và giao lắp đúng giờ!', createdAt: '2026-11-10T09:30:00.000Z' },
+  { id: 2, productId: 1, author: 'Minh Khoa', rating: 4, comment: 'Màu vải be rất sang, hợp với phòng khách chung cư nhà mình.', createdAt: '2026-11-12T14:15:00.000Z' },
+  { id: 3, productId: 2, author: 'Lan Phương', rating: 5, comment: 'Ghế thư giãn êm ái, chất da mềm mịn rất đáng tiền.', createdAt: '2026-11-14T16:00:00.000Z' }
 ];
 
 @Injectable({ providedIn: 'root' })

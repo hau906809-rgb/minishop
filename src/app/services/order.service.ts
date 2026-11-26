@@ -1,7 +1,7 @@
 import { Injectable, signal } from '@angular/core';
 import { CartItem, Order, OrderStatus, PaymentMethod } from '../models/product.model';
 
-const ORDERS_KEY = 'minishop_orders';
+const ORDERS_KEY = 'mocdecor_orders';
 
 export interface VoucherInfo {
   code: string;
@@ -30,18 +30,18 @@ export class OrderService {
   evaluateVoucher(code: string, subtotal: number): { valid: boolean; message: string; voucher?: VoucherInfo } {
     const c = code.trim().toUpperCase();
     if (!c) return { valid: false, message: 'Vui lòng nhập mã giảm giá.' };
-    if (c === 'ORANGE10') {
+    if (c === 'MOC10') {
       const discount = Math.round(subtotal * 0.1);
       return { valid: true, message: 'Áp dụng giảm 10% thành công!', voucher: { code: c, label: 'Giảm 10%', discount } };
     }
-    if (c === 'BLOOM50K') {
-      if (subtotal < 300000) return { valid: false, message: 'Mã BLOOM50K áp dụng cho đơn từ 300.000đ.' };
-      return { valid: true, message: 'Áp dụng giảm 50.000đ thành công!', voucher: { code: c, label: 'Giảm 50.000đ', discount: 50000 } };
+    if (c === 'NOITHAT500K') {
+      if (subtotal < 3000000) return { valid: false, message: 'Mã NOITHAT500K áp dụng cho đơn từ 3.000.000đ.' };
+      return { valid: true, message: 'Áp dụng giảm 500.000đ thành công!', voucher: { code: c, label: 'Giảm 500.000đ', discount: 500000 } };
     }
     if (c === 'FREESHIP') {
-      return { valid: true, message: 'Miễn phí vận chuyển!', voucher: { code: c, label: 'Freeship', discount: 0, freeShip: true } };
+      return { valid: true, message: 'Miễn phí vận chuyển & lắp đặt!', voucher: { code: c, label: 'Freeship', discount: 0, freeShip: true } };
     }
-    return { valid: false, message: 'Mã giảm giá không hợp lệ. Thử: ORANGE10, BLOOM50K, FREESHIP' };
+    return { valid: false, message: 'Mã giảm giá không hợp lệ. Thử: MOC10, NOITHAT500K, FREESHIP' };
   }
 
   placeOrder(payload: {
@@ -70,7 +70,7 @@ export class OrderService {
     const id = Date.now();
     const order: Order = {
       id,
-      code: 'OB' + String(id).slice(-6),
+      code: 'MD' + String(id).slice(-6),
       userId: payload.userId,
       customerName: payload.customerName,
       phone: payload.phone,

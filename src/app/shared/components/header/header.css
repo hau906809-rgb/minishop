@@ -1,10 +1,95 @@
-.header { background: #f37021; color: white; padding: 12px 16px; position: sticky; top: 0; z-index: 10; }
-.top { display: flex; justify-content: space-between; align-items: center; }
-.top-actions { display: flex; align-items: center; gap: 12px; }
-.logo { font-size: 22px; font-weight: bold; }
-.cart b { background: white; color: #f37021; border-radius: 10px; padding: 1px 7px; font-size: 13px; }
-.search { display: flex; gap: 6px; margin-top: 10px; }
-.search input { flex: 1; min-width: 0; padding: 10px; border: 0; border-radius: 8px; }
-.search button { border: 0; border-radius: 8px; padding: 0 14px; background: #c2410c; color: white; }
-.menu { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 10px; font-size: 13px; }
-.menu a { opacity: .92; }
+.header {
+  background: linear-gradient(135deg, #2b211b 0%, #3d2c22 100%);
+  color: #fcfaf7;
+  padding: 14px 16px 12px;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  box-shadow: 0 4px 20px rgba(36, 31, 28, 0.16);
+}
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.top-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.logo {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #fcfaf7;
+}
+.logo span {
+  color: #ddb892;
+  font-weight: 600;
+}
+.cart {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 5px 10px;
+  border-radius: 999px;
+  font-size: 13px;
+  transition: background 0.2s ease;
+}
+.cart:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+.cart b {
+  background: #ddb892;
+  color: #241f1c;
+  border-radius: 999px;
+  padding: 1px 7px;
+  font-size: 12px;
+}
+.search {
+  display: flex;
+  gap: 6px;
+  margin-top: 10px;
+}
+.search input {
+  flex: 1;
+  min-width: 0;
+  padding: 9px 12px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.96);
+  color: #241f1c;
+  font-size: 13px;
+  outline: none;
+}
+.search button {
+  border: 0;
+  border-radius: 10px;
+  padding: 0 16px;
+  background: #c87d55;
+  color: white;
+  font-weight: 600;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+.search button:hover {
+  background: #b06742;
+}
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+  margin-top: 10px;
+  font-size: 12px;
+  font-weight: 500;
+}
+.menu a {
+  color: #e6ddd3;
+  transition: color 0.15s ease;
+}
+.menu a:hover {
+  color: #ddb892;
+}

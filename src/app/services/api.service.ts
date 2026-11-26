@@ -5,7 +5,7 @@ import { environment } from '../../environments/environment';
 import { Banner, Blog, Category, HomeData, Product, ProductQuery } from '../models/product.model';
 import { BANNERS, BLOGS, CATEGORIES, PRODUCTS } from '../data/products.data';
 
-const LOCAL_PRODUCTS_KEY = 'minishop_products_override';
+const LOCAL_PRODUCTS_KEY = 'mocdecor_products_override';
 
 function getLocalProducts(): Product[] {
   try {

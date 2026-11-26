@@ -5,12 +5,12 @@ interface StoredUser extends User {
   password: string;
 }
 
-const SESSION_KEY = 'minishop_user';
-const USERS_KEY = 'minishop_users';
+const SESSION_KEY = 'mocdecor_user';
+const USERS_KEY = 'mocdecor_users';
 
 const DEFAULT_USERS: StoredUser[] = [
-  { id: 1, name: 'Admin OrangeBloom', email: 'admin@orangebloom.vn', phone: '0901234567', address: '123 Nguyễn Huệ, Q.1, TP.HCM', role: 'admin', password: '123456' },
-  { id: 2, name: 'Nguyễn Minh Anh', email: 'khach@orangebloom.vn', phone: '0987654321', address: '45 Lê Lợi, Q.1, TP.HCM', role: 'user', password: '123456' }
+  { id: 1, name: 'Admin MộcDecor', email: 'admin@mocdecor.vn', phone: '0901234567', address: '128 Thảo Điền, TP. Thủ Đức, TP.HCM', role: 'admin', password: '123456' },
+  { id: 2, name: 'Nguyễn Minh Anh', email: 'khach@mocdecor.vn', phone: '0987654321', address: '45 Lê Lợi, Q.1, TP.HCM', role: 'user', password: '123456' }
 ];
 
 @Injectable({ providedIn: 'root' })

@@ -41,9 +41,9 @@ export class Products implements OnInit {
     if (kw) result = result.filter(p => p.name.toLowerCase().includes(kw));
     if (this.onlyHot()) result = result.filter(p => p.hot);
     if (this.inStock()) result = result.filter(p => p.stock > 0);
-    if (this.priceRange() === 'under-300') result = result.filter(p => p.price < 300000);
-    if (this.priceRange() === '300-600') result = result.filter(p => p.price >= 300000 && p.price <= 600000);
-    if (this.priceRange() === 'over-600') result = result.filter(p => p.price > 600000);
+    if (this.priceRange() === 'under-2m') result = result.filter(p => p.price < 2000000);
+    if (this.priceRange() === '2m-5m') result = result.filter(p => p.price >= 2000000 && p.price <= 5000000);
+    if (this.priceRange() === 'over-5m') result = result.filter(p => p.price > 5000000);
     if (this.sortBy() === 'price-asc') result.sort((a, b) => a.price - b.price);
     if (this.sortBy() === 'price-desc') result.sort((a, b) => b.price - a.price);
     if (this.sortBy() === 'newest') result.sort((a, b) => b.id - a.id);

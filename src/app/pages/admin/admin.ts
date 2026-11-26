@@ -11,7 +11,7 @@ import { Category, OrderStatus, Product } from '../../models/product.model';
   imports: [DecimalPipe, DatePipe, ReactiveFormsModule],
   template: `
   <section class="section">
-    <h2 class="section-title">🛠️ Trang quản trị OrangeBloom</h2>
+    <h2 class="section-title">🛠️ Trang quản trị MộcDecor</h2>
 
     <div class="auth-tabs">
       <button type="button" [class.active]="tab() === 'overview'" (click)="tab.set('overview')">Tổng quan</button>
@@ -34,7 +34,7 @@ import { Category, OrderStatus, Product } from '../../models/product.model';
         <form [formGroup]="form" (ngSubmit)="saveProduct()" class="form-stack">
           <label>
             <span>Tên sản phẩm *</span>
-            <input type="text" formControlName="name" placeholder="Bó Hoa Hướng Dương Nắng Mai" />
+            <input type="text" formControlName="name" placeholder="Ghế Thư Giãn Gỗ Sồi" />
           </label>
           <div class="form-row-2">
             <label>
@@ -66,7 +66,7 @@ import { Category, OrderStatus, Product } from '../../models/product.model';
           </label>
           <label>
             <span>Mô tả</span>
-            <input type="text" formControlName="description" placeholder="Mô tả ngắn về bó hoa..." />
+            <input type="text" formControlName="description" placeholder="Mô tả ngắn về sản phẩm nội thất..." />
           </label>
           <label class="inline-check">
             <input type="checkbox" formControlName="hot" /> Sản phẩm HOT
@@ -115,7 +115,7 @@ import { Category, OrderStatus, Product } from '../../models/product.model';
               </select>
             </div>
             <p class="hint">{{ o.createdAt | date:'dd/MM/yyyy HH:mm' }} · {{ o.phone }} · {{ o.address }}</p>
-            <p><strong>Tổng: {{ o.total | number:'1.0-0' }}đ</strong> ({{ o.items.length }} loại hoa)</p>
+            <p><strong>Tổng: {{ o.total | number:'1.0-0' }}đ</strong> ({{ o.items.length }} sản phẩm)</p>
           </div>
         } @empty {
           <p class="empty">Chưa có đơn hàng nào.</p>
@@ -154,7 +154,7 @@ export class Admin implements OnInit {
     oldPrice: [0],
     categoryId: [1],
     stock: [10, [Validators.min(0)]],
-    image: ['https://images.unsplash.com/photo-1561181286-d3fee7d55364?w=600', [Validators.required]],
+    image: ['https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600', [Validators.required]],
     description: [''],
     hot: [false]
   });
@@ -223,7 +223,7 @@ export class Admin implements OnInit {
       oldPrice: 0,
       categoryId: 1,
       stock: 10,
-      image: 'https://images.unsplash.com/photo-1561181286-d3fee7d55364?w=600',
+      image: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600',
       description: '',
       hot: false
     });

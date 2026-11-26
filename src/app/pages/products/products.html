@@ -25,9 +25,9 @@
     </select>
     <select [value]="priceRange()" (change)="priceRange.set($any($event.target).value)">
       <option value="all">Tất cả mức giá</option>
-      <option value="under-300">Dưới 300.000đ</option>
-      <option value="300-600">300.000đ - 600.000đ</option>
-      <option value="over-600">Trên 600.000đ</option>
+      <option value="under-2m">Dưới 2.000.000đ</option>
+      <option value="2m-5m">2.000.000đ - 5.000.000đ</option>
+      <option value="over-5m">Trên 5.000.000đ</option>
     </select>
     <button type="button" class="btn-outline" (click)="clearFilters()">Xóa bộ lọc</button>
     <label><input type="checkbox" [checked]="onlyHot()" (change)="onlyHot.set($any($event.target).checked)" /> Chỉ HOT</label>

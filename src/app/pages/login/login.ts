@@ -22,7 +22,7 @@ import { AuthService } from '../../services/auth.service';
       <form [formGroup]="loginForm" (ngSubmit)="submitLogin()" class="form-stack">
         <label>
           <span>Email</span>
-          <input type="email" formControlName="email" placeholder="example@orangebloom.vn" />
+          <input type="email" formControlName="email" placeholder="example@mocdecor.vn" />
           @if (loginForm.controls.email.touched && loginForm.controls.email.invalid) {
             <small class="err">Vui lòng nhập email hợp lệ.</small>
           }
@@ -40,8 +40,8 @@ import { AuthService } from '../../services/auth.service';
       <div class="demo-box">
         <p>Tài khoản dùng thử nhanh:</p>
         <div class="demo-actions">
-          <button type="button" class="btn-outline" (click)="fillDemo('khach@orangebloom.vn', '123456')">Khách hàng</button>
-          <button type="button" class="btn-outline" (click)="fillDemo('admin@orangebloom.vn', '123456')">Quản trị (Admin)</button>
+          <button type="button" class="btn-outline" (click)="fillDemo('khach@mocdecor.vn', '123456')">Khách hàng</button>
+          <button type="button" class="btn-outline" (click)="fillDemo('admin@mocdecor.vn', '123456')">Quản trị (Admin)</button>
         </div>
       </div>
     } @else {

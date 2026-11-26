@@ -16,7 +16,7 @@ import { PaymentMethod } from '../../models/product.model';
     <h2 class="section-title">🧾 Thanh toán đơn hàng</h2>
 
     @if (!cart.items().length) {
-      <p class="empty">Giỏ hàng đang trống. <a routerLink="/products">Chọn hoa ngay</a></p>
+      <p class="empty">Giỏ hàng đang trống. <a routerLink="/products">Chọn nội thất ngay</a></p>
     } @else {
       <form [formGroup]="form" (ngSubmit)="submit()" class="form-stack card-box">
         <label>
@@ -44,8 +44,8 @@ import { PaymentMethod } from '../../models/product.model';
         </label>
 
         <label>
-          <span>Ghi chú (thiệp chúc mừng, giờ giao...)</span>
-          <input type="text" formControlName="note" placeholder="Ví dụ: Giao trước 17h, ghi thiệp Chúc Mừng" />
+          <span>Ghi chú (lịch giao hàng, hỗ trợ lắp đặt...)</span>
+          <input type="text" formControlName="note" placeholder="Ví dụ: Giao cuối tuần, nhà có thang máy" />
         </label>
 
         <label>
@@ -58,7 +58,7 @@ import { PaymentMethod } from '../../models/product.model';
         </label>
 
         <div class="voucher-row">
-          <input type="text" formControlName="voucherCode" placeholder="Mã giảm giá (ORANGE10, BLOOM50K, FREESHIP)" />
+          <input type="text" formControlName="voucherCode" placeholder="Mã giảm giá (MOC10, NOITHAT500K, FREESHIP)" />
           <button type="button" class="btn-outline" (click)="applyVoucher()">Áp dụng</button>
         </div>
         @if (voucherMsg()) {

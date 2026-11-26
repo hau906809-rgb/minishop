@@ -3,33 +3,34 @@
   max-width: 430px;
   min-height: 100vh;
   margin: 0 auto;
-  background: #ffffff;
-  box-shadow: 0 0 25px rgba(0, 0, 0, 0.08);
+  background: var(--surface, #fcfaf7);
+  box-shadow: 0 10px 40px rgba(36, 31, 28, 0.1);
   display: flex;
   flex-direction: column;
   position: relative;
-  padding-bottom: 70px; /* chừa khoảng cho bottom-nav */
+  padding-bottom: 76px;
 }
 
 .main-content {
   flex: 1;
-  padding: 12px 14px;
+  padding: 16px 14px 20px;
 }
 
 .toast-popup {
   position: fixed;
-  bottom: 80px;
+  bottom: 84px;
   left: 50%;
   transform: translateX(-50%);
-  background: rgba(33, 33, 33, 0.92);
-  color: #fff;
+  background: rgba(36, 31, 28, 0.94);
+  backdrop-filter: blur(8px);
+  color: #fcfaf7;
   padding: 10px 18px;
-  border-radius: 24px;
+  border-radius: 999px;
   font-size: 13px;
   font-weight: 500;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
   z-index: 999;
-  animation: fadeInOut 0.25s ease-in-out;
+  animation: fadeInOut 0.25s ease-out;
   pointer-events: none;
   white-space: nowrap;
 }
